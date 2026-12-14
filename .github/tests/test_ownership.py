@@ -203,7 +203,7 @@ class OwnershipTests(unittest.TestCase):
         ).splitlines()
         self.assertFalse(set(changes) - allowed, f"Protected paths changed: {changes}")
         workflow = (ROOT / ".github/workflows/ownership.yml").read_text()
-        self.assertIn("branches: [miyako-windows-services-ownership, master]", workflow)
+        self.assertIn("branches: [miyako-windows-services-ownership, main]", workflow)
         self.assertIn("fetch-depth: 0", workflow)
         self.assertIn("runs-on: macos-latest", workflow)
         self.assertNotRegex(
