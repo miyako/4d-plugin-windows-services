@@ -2,7 +2,7 @@ name: Ownership regression
 
 on:
   push:
-    branches: [miyako-windows-services-ownership, master]
+    branches: [miyako-windows-services-ownership, main]
     paths:
       - '4D Plugin API/**'
       - '4DPlugin.cpp'
